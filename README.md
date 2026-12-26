@@ -2,9 +2,22 @@
 
 ## Project Overview
 
-This project combines bioinformatics, statistical analysis, and machine learning to investigate repetitive nucleotide patterns in four hantaviruses: Hantaan, Dobrava-Belgrade, Puumala, and Sin Nombre.
+This project combines bioinformatics, statistical analysis, and machine learning to investigate repetitive nucleotide patterns in four hantaviruses.
 
 The main objective is to explore the potential of nucleotide repeats as discriminative features for virus classification and identify patterns relevant to species differentiation.
+
+## Dataset
+
+The nucleotide sequences used in this project were obtained from the [NCBI Nucleotide database](https://www.ncbi.nlm.nih.gov/nucleotide/) and stored in FASTA format.
+
+The dataset includes nucleotide sequences from four hantaviruses: Hantaan, Dobrava-Belgrade, Puumala, and Sin Nombre.
+
+Two datasets were analyzed separately:
+
+- All available nucleotide sequences.
+- Complete nucleotide sequences.
+
+This approach enables a comparative analysis of repetitive nucleotide patterns and classification performance across datasets.
 
 ## Methodology
 
@@ -28,7 +41,9 @@ The main objective is to explore the potential of nucleotide repeats as discrimi
 
 Python · Pandas · NumPy · Scikit-learn · XGBoost · Matplotlib · Biopython · Jupyter Notebook · Repeats Plus
 
-## Getting Started
+## Installation and Usage
+
+The project was developed and executed in a Linux environment.
 
 ### 1. Clone the repository
 
@@ -53,7 +68,6 @@ Repeats_Plus_package/Programs/StatRepeats/Linux/
 
 Copy `Analiza_ripita.ipynb` into the same directory.
 
-The repeat extraction tool requires a Linux environment. Windows users can use WSL.
 
 If necessary, grant execution permission:
 
