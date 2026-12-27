@@ -94,5 +94,3 @@ Run all cells in each notebook. The preprocessing notebooks generate the dataset
 ## Author
 
 Natalija Filipović
-
-Academic project in bioinformatics and machine learning.
