@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project combines bioinformatics, statistical analysis, and machine learning to investigate repetitive nucleotide patterns in four hantaviruses.
+This project combines bioinformatics, data analysis, and machine learning to investigate repetitive nucleotide patterns in four hantaviruses.
 
 The main objective is to explore the potential of nucleotide repeats as discriminative features for virus classification and identify patterns relevant to species differentiation.
 
